@@ -135,3 +135,6 @@ websocket-client==1.9.2
 widgetsnbextension==4.0.16
 xxhash==4.0.1
 yarl==1.25.1
+gliner==0.2.29
+ipykernel==7.4.0
+torch==2.13.0
