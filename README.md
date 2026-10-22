@@ -7,7 +7,7 @@ Natural language processing project looking into information retrieval from avia
 run this in the terminal to get the dataset
 git clone https://github.com/qge/ASRS.git
 
-afterwards run this in venv to get the gliner model:
+afterwards run this in venv to get the gliner model, make sure to run it in a folder called model, next to the gliner notebook:
 set HF_HUB_DISABLE_XET=1
 hf download urchade/gliner_medium-v2.1 --local-dir gliner_medium_v2.1
 
